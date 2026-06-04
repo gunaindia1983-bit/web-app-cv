@@ -1,0 +1,142 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f6f6;
+}
+
+
+.proj-container {
+  width: 500px;
+  margin: 40px auto;
+  flex: 2;
+}
+
+.proj-card-container {
+  display: flex;
+  width: 500px;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: #666;
+  scroll-snap-type: x mandatory;
+
+
+}
+
+
+.proj-card-container::-webkit-scrollbar {
+  display: none;
+}
+
+
+.proj-heading {
+  display: inline-block;
+  border: 1px solid #ccc;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 300;
+  margin-bottom: 20px;
+  background: #fff;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+.proj-card {
+
+  width: 200px;
+  height: 325px;
+  background: white;
+  padding: 7px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  font-weight: 300;
+  box-shadow: 0 8px 25px rgba(19, 19, 19, 0.05);
+  justify-content: space-between;
+  scroll-snap-align: start;
+}
+
+
+
+.proj-icon img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+
+.proj-title {
+  font-size: 15px;
+  font-weight: 300;
+  /* margin-bottom: 10px; */
+    margin: 10px 0;
+
+}
+
+.proj-description {
+  /* color: #666;
+  font-size: 13px; */
+   color: #2c2b2b;
+  font-size: 14px;
+}
+
+.proj-link{
+  width: 100px; 
+  margin-top: 10px;
+  text-align: left;
+  /* margin-right: 100px;  */
+  justify-content: flex-start;
+  padding: 2px 2px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 12px;
+  color: #555;
+  outline: 0px solid transparent;
+  transition: outline-width 0.1s ease;
+
+}
+
+.proj-link:hover{
+  outline: 1px solid #333; 
+  width: 105px;
+}
+
+
+
+.arrow1 {
+   position: absolute;
+  top: 500%;
+  transform: translateY(-40%);
+  background: rgba(0, 0, 0, 0.3);
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.arrow1 svg {
+  width: 18px;
+  height: 18px;
+}
+
+.arrow1:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.arrow1.left {
+  left: 1000px;
+}
+
+.arrow1.right {
+  right: 1000px;
+}

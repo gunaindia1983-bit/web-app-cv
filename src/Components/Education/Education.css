@@ -1,0 +1,102 @@
+.edu-container{
+    margin-top: 20px;;
+    width: 500px;
+    margin: 40px auto;
+
+}
+
+.edu-label{
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    background-color: #fff;
+    font-size: 14px;
+
+}
+
+.edu-card{
+    border: 1px dashed #d3d3d3;
+    border-radius: 14px;
+    background: #fff;
+    padding: 1px;
+    margin-bottom: 30px;
+}
+
+.edu-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.edu-left{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.edu-icon img{
+   width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    object-fit: cover;
+
+}
+
+.edu-title{
+    font-size: 16px;
+    font-weight: 300;
+    margin-bottom: 4px;
+    margin-top: 2px;
+}
+
+.edu-subtitle{
+    color: #666;
+    font-size: 13px;
+
+}
+
+.edu-country{
+
+    color: #666;
+    font-size: 13px;
+    padding-bottom: 5px;
+
+}
+
+.edu-right{
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.edu-duration{
+    color:#666;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.edu-toggle-btn, .edu-close-btn{
+    border:none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+    padding-bottom: 15px;
+    text-align: start;
+}
+
+.edu-card-content{
+    margin-top: 16px;
+    color: #555;
+    line-height: 1.6;
+    font-size: 15px;
+    border-top: 1px dashed #d3d3d3;
+    margin-top: 0px;
+    padding: 10px;
+    
+
+}
+

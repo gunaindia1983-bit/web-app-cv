@@ -1,0 +1,110 @@
+.skills-container {
+
+
+    width: 500px;
+    padding-left: 30px;
+    padding-top: 50px;
+   
+
+
+}
+
+.skills-heading {
+    /* display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    padding: 1px 5px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    background-color: #fff;
+    font-size: 15px; */
+
+    display: inline-block;
+
+  /* background-color: rgb(255, 255, 255); */
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 1px;
+
+
+  border: 1px solid rgb(223, 221, 221);
+  /* border-radius: 9px; */
+  padding: 1px 5px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  /* background-color: #fff; */
+  font-size: 14px;
+  color: black
+}
+
+.skills-box {
+
+    /* display: flex;
+    flex-wrap: wrap; */
+    display: grid;
+    /* grid-template-columns: repeat(4,.5fr); */
+    grid-template-columns: fit-content(40px) auto fit-content(40px);
+    
+    gap: 10px;
+    bottom: 10%;
+    top:10%;
+text-align: center; 
+padding-top: 20px;
+    
+    
+    
+    /* align-content: flex-start; */
+   
+      
+
+}
+
+.skills-box-card{
+
+    background:white;
+    height: 20px;
+    width: fit-content;
+    padding-bottom: 40px;
+    padding-top: 1px;
+    
+    padding-right:25px;
+    padding-left: 25px;
+    border-radius: 12px;
+    font-size: 14px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 1px;
+    white-space: nowrap;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.skills-box-card p{
+    text-align: center;
+
+}
+
+
+
+/* CHIPS */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    background: #f1f1f1;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+/* 
+.skills-box-card p{
+    
+    padding: 1px;
+    border: 1px solid whitesmoke;
+    border-radius: 10px;
+    background-color: #fff;
+    text-align: center;
+    padding: 10px;
+
+
+} */

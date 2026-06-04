@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+    font-weight: 200;
+    line-height: 1.5;
+    color: #555;
+} 
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+
+.sidebar-container {
+    width: 240px;
+    position: sticky;
+    top: 30px;
+    height: fit-content;
+    font-size: 12.5px;
+}
+ 
+/* 
+.app-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px;
+    align-items: flex-start;
+    max-width: 850px;
+    margin: auto;
+}    */
+
+.heading h4 {
+    display: inline-block;
+    border: 1px solid #ccc;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 300;
+    margin-bottom: 40px;
+    background: #fff;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+
+.sidebar-container {
+    width: 240px;
+    position: sticky;
+    top: 30px;
+    height: fit-content;
+
+    margin-left: 220px;
+    position: -webkit-sticky;
+    /* For Safari support */
+
+}
+
+.sidebar {
+    width: 240px;
+
+    position: sticky;
+    top: 30px;
+
+    height: fit-content;
+    font-size: 12.5px;
+}
+
+.sidebar-top {
+    /* display: flex;
+    align-items: left;
+    flex-direction: column;
+    gap: 20px;
+    border: none ;
+    border-radius: 14px;
+    background-color: white;
+    padding: 80px;
+    width: 15%;
+    height: 350px;    */
+
+
+    background-color: rgb(255, 255, 255);
+    width: 210px;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 1px;
+    opacity: 1;
+    margin-bottom: 10px;
+    padding: 5px 10px
+}
+
+.sidebar-top img {
+
+    width: 100%;
+    height: 100%;
+    /* position: relative; */
+    object-fit: cover;
+    border-radius: 14px;
+    margin: 5px;
+    margin-top: 10px;
+}
+
+.sidebar-intro {
+    /* font-size: 24px;
+    font-weight: medium; */
+    flex-flow: column;
+    flex: none;
+    place-content: flex-start center;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    height: min-content;
+    padding: 0;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    font-size: large;
+    font-weight: 500;
+}
+
+
+.sidebar-intro h2 {
+    font-size: 21px;
+}
+
+.sidebar-intro p {
+    font-size: 14px;
+}
+
+.sidebar-role {
+    font-size: 18px;
+    color: #555;
+    white-space: nowrap;
+}
+
+.sidebar-work {
+    font-size: 16px;
+    color: #777;
+    border: 1px solid lightgray;
+    border-radius: 600px;
+    padding: 4px 40px;
+    width: fit-content;
+    white-space: nowrap;
+
+}
+
+.sidebar-location {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.sidebar-location p {
+    padding: 1px 0px;
+
+}
+
+.badge {
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    width: fit-content;
+    padding: 2px 10px;
+    margin: 12px 0px;
+    font-size: 14px;
+}
+
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.25;
+    }
+}
+
+.dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: #28a745;
+    margin-right: 2px;
+
+    border-radius: 50%;
+    animation: blink 1.5s infinite ease-in-out;
+}
+
+/* 
+.sidebar-location .dot {
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    width: fit-content;
+    padding: 2px 10px;
+    margin: 12px 0px;
+
+} */
+
+
+.sidebar-bot {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border: none;
+    border-radius: 14px;
+    background-color: white;
+    /* padding: 2px; */
+    width: 210px;
+    height: 190px;
+    font-size: 16px;
+    color: #555;
+
+    background-color: rgb(255, 255, 255);
+
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 1px;
+    opacity: 1;
+    margin-bottom: 10px;
+    padding: 5px 10px
+}
+
+.sidebar-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0;
+    width: 200px;
+    font-size: 14px;
+
+}
+
+.sidebar-btn {
+    display: flex;
+    flex-direction: column;
+
+
+
+    padding: 0;
+}
+
+.btn-light {
+
+    border: none;
+    border-radius: 8px;
+    width: 200px;
+    height: 40px;
+    color: black;
+
+}
+
+
+.btn-dark {
+
+    background-color: #333;
+    border: none;
+    border-radius: 8px;
+    width: 200px;
+    height: 40px;
+    color: white;
+
+}

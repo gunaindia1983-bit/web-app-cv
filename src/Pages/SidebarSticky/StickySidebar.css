@@ -1,0 +1,14 @@
+.sidebar{
+    
+    
+  border: 3px solid black;
+  padding: 15px;
+  background-color: #fff;
+  width: 25%;
+  height: 25vh; 
+  min-height: 200px;
+  overflow: auto;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 5%;
+}
