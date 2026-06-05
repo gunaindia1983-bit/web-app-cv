@@ -85,3 +85,22 @@
   /* border-color: #aaa; */
   border-color: rgb(41, 43, 41);
 }
+
+
+
+
+@media (max-width:768px) {
+
+     .links-container{
+      
+       padding-left: 220px; 
+    }
+
+    .link-card-container{
+      display: flex;
+      flex-direction: column;
+      width: 55%;
+    }
+   
+
+  }

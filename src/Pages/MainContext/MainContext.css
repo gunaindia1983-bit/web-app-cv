@@ -10,3 +10,13 @@
   /* padding-right: 140px; */
   /* background-color: #f8f9fa; */
 } 
+
+
+@media (max-width:750px) {
+    .main-context{
+        flex-direction: column;
+        width: 20%;
+        /* justify-content: start; */
+        /* padding-left: 10px; */
+    }
+  }

@@ -38,3 +38,26 @@
 .intro-container p{
   white-space: pre-line;
 }
+
+
+
+@media (max-width:768px) {
+    .intro-container{
+       /* Transform sticky desktop sidebar into an off-canvas mobile drawer */
+  
+    /* position:relative; */
+    padding-left: 220px; 
+    width: 50%;
+    /* Aligns right beneath the mobile header */
+    /* right: 1200px; */
+    /* right: -200px; */
+    /* width: 20px; */
+    /* height: calc(100vh - 60px); */
+    /* transition: left 0.3s ease-in-out;  */
+    /* z-index: 99; */
+  
+    /* left: 0;  */
+  
+    }
+  }
+

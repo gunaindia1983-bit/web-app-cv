@@ -96,6 +96,29 @@ padding-top: 20px;
     border-radius: 12px;
     font-size: 14px;
 }
+
+
+@media (max-width:768px) {
+
+     .skills-container{
+      
+   
+    padding-left: 220px; 
+    width: 50%;
+   
+  
+    }
+    .skills-box{
+      
+    grid-template-columns: 1fr;
+    /* padding-left: 220px;  */
+    /* width: 50%; */
+   
+  
+    }
+  }
+
+
 /* 
 .skills-box-card p{
     

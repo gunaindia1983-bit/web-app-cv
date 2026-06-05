@@ -108,3 +108,32 @@
     font-weight: 300;
     color:#4f4c4c;
 }
+
+
+
+
+@media (max-width:768px) {
+
+     .contact-container{
+      
+       padding-left: 220px; 
+       
+    }
+
+
+
+    .contact-input input{
+      
+      width: 50%;
+    }
+    .contact-input textarea{
+      
+      width: 50%;
+    }
+    .contact-input button{
+      
+      width: 50%;
+    }
+   
+
+  }

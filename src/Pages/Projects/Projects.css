@@ -176,3 +176,25 @@
 .arrow1.right {
   right: 290px;
 }
+
+
+
+@media (max-width:768px) {
+
+     .proj-container{
+      
+   
+    padding-left: 220px; 
+    width: 60%;
+   
+  
+    }
+    .proj-card-container{
+      
+    flex-direction: column;
+    /* padding-left: 220px;  */
+    /* width: 50%; */
+   
+  
+    }
+  }

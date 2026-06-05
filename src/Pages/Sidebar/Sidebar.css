@@ -248,3 +248,24 @@
     font-weight: 500;
 
 }
+
+
+@media (max-width:768px) {
+    .sidebar-container{
+       /* Transform sticky desktop sidebar into an off-canvas mobile drawer */
+  
+    position: fixed;
+    top: 60px; /* Aligns right beneath the mobile header */
+    right: 1650px;
+    width: 5%;
+    
+    /* right: -200px; */
+    /* width: 20px; */
+    /* height: calc(100vh - 60px); */
+    transition: left 0.3s ease-in-out; 
+    z-index: 99;
+  
+    /* left: 0;  */
+  
+    }
+  }
