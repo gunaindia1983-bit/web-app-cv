@@ -1,34 +1,7 @@
 import React from 'react'
 import './Education.css'
-import { assets } from '../../assets/assets';
+import { assets,education } from '../../assets/assets';
 import { useState } from 'react';
-
-const education = [
-    {
-        college: "University of Waterloo",
-        degree: "Masters in Management Sciences",
-        year: "Sep 2017 - Apr 2019",
-        country: "Canada",
-        icon: assets.waterloo,
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry "
-
-    }, {
-        college: "University of Waterloo",
-        degree: "Graduate Diploma in Data Analytics",
-        year: "Sep 2017 - Apr 2019",
-        country: "Canada",
-        icon: assets.waterloo,
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry "
-
-    }, {
-        college: "Anna University",
-        degree: "Electronics and Instrumentation Engg. ",
-        year: "Jun 2010 - Apr 2014",
-        country: "India",
-        icon: assets.annaUniversity,
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry "
-
-    }];
 
 const EducationCard = ({ item }) => {
     const [open, setOpen] = useState(false)

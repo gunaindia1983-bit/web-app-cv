@@ -1,4 +1,5 @@
 .proj-container {
+  /* position: relative; */
   /* width: 500px;
   margin-top: 1px; */
     /* gap: 30px; */
@@ -15,6 +16,7 @@
 .proj-card-container {
   display: flex;
   align-items: flex-start;
+  flex-grow: 1;
   width: 500px;
   overflow-x: hidden;
   scroll-behavior: smooth;
@@ -76,6 +78,7 @@
   width: 200px;
   height: 360px;
   background: white;
+  
   padding: 7px;
   border-radius: 18px;
   margin-bottom: 20px;
@@ -138,9 +141,10 @@
 
 
 .arrow1 {
-  position: absolute;
-  top: 190%;
-  transform: translateY(-40%);
+  position:absolute;
+  justify-content: space-between;
+  top: 135%;
+  transform: translateY(-30%);
   background: rgba(0, 0, 0, 0.3);
   border: none;
   width: 35px;
@@ -164,10 +168,11 @@
   cursor: not-allowed;
 }
 
+
 .arrow1.left {
   left: 650px;
 }
 
 .arrow1.right {
-  right: 300px;
+  right: 290px;
 }

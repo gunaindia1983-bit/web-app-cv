@@ -11,23 +11,23 @@
 
     padding: 0px;
 
-    width: 22%;
+    width: 15%;
     /* height: 25vh; */
     /* min-height: 100vh; */
     /* overflow: auto; */
     position: -webkit-sticky;
     position: sticky;
     top: 5%;
-    left: 25%;
+    /* left: 25%; */
     transform: translateX(-70%);
 
     /* Triggers the entrance animation on landing */
-    animation: slideInRight 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    animation: slideInRight 2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
 }
 
 @keyframes slideInRight {
   from {
-    transform: translateX(-10%);
+    transform: translateX(-30%);
   }
   to {
     transform: translateX(0);
@@ -82,7 +82,7 @@
 
 
 .sidebar-intro .intro-text {
-    font-size: 21px;
+    font-size: 16px;
     margin-bottom: 0px;
     color: black;
 }
@@ -203,7 +203,6 @@
     display: flex;
     flex-direction: column;
     margin: 2px 20px;
-
     text-align: center;
 }
 
@@ -212,16 +211,29 @@
 
 }
 
-.btn-light {
+.btn-light{
 
-    border: none;
+    /* border: 1px solid balck;
     border-radius: 8px;
     width: 185px;
     height: 40px;
     color: black;
+    padding-top: 10px;
+    text-decoration: none; */
+
+    background-color: white;
+    border: 0.5px solid lightgray ;
+    border-radius: 8px;
+    width: 185px;
+    height: 35px;
+    color: black;
+    padding-top: 10px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 500;
+    
 
 }
-
 
 .btn-dark {
 
@@ -233,5 +245,6 @@
     color: white;
     padding-top: 10px;
     text-decoration: none;
+    font-weight: 500;
 
 }

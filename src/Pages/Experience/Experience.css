@@ -139,6 +139,8 @@
   border-top: 1px dashed #d3d3d3;
   margin-top: 0px;
   padding: 10px;
+  white-space: pre-line;
+
 }
 
 

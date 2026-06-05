@@ -16,8 +16,9 @@ const MainContext = () => {
       <main className='main-context'>
       <Intro/>
       <Skills/>
-      <Experience/>
       <Projects/>
+      <Experience/>
+      
       <Education/>
       <Links/>
       <Contact />

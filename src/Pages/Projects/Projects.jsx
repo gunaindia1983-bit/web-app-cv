@@ -1,40 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import './Projects.css'
-import { assets } from '../../assets/assets'
+import { assets,projects } from '../../assets/assets'
 import { FaChevronLeft, FaChevronRight } from 'react-icons/fa';
-
-const projects = [{
-    name: "Fibit",
-    icon: assets.fitness,
-    description: "A fitness tracking application that allows users to monitor their physical activity, set fitness goals, and track progress over time.",
-    link: "https://medium.com/@gunasekaran9600/data-engineering-toy-project-6a3486d673d4"
-}, {
-    name: "Fuber",
-    icon: assets.food_delivery,
-    description: "A food delivery application that allows users to browse restaurants, order food, and track their deliveries in real-time.",
-    link: "https://delipvery-app-frontend.onrender.com"
-}, {
-    name: "Fibit",
-    icon: assets.fitness,
-    description: "A fitness tracking application that allows users to monitor their physical activity, set fitness goals, and track progress over time.",
-    link: "https://medium.com/@gunasekaran9600/data-engineering-toy-project-6a3486d673d4"
-}, {
-    name: "Fuber",
-    icon: assets.food_delivery,
-    description: "A food delivery application that allows users to browse restaurants, order food, and track their deliveries in real-time.",
-    link: "https://delipvery-app-frontend.onrender.com"
-},
-{
-    name: "Fibit",
-    icon: assets.fitness,
-    description: "A fitness tracking application that allows users to monitor their physical activity, set fitness goals, and track progress over time. ",
-    link: "https://medium.com/@gunasekaran9600/data-engineering-toy-project-6a3486d673d4"
-}, {
-    name: "Uber",
-    icon: assets.food_delivery,
-    description: "A food delivery application that allows users to browse restaurants, order food, and track their deliveries in real-time.",
-    link: "https://delipvery-app-frontend.onrender.com"
-}]
 
 
 
@@ -130,4 +97,4 @@ const Projects = () => {
     )
 }
 
-export default Projects;
+export default Projects;;
