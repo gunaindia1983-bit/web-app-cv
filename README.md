@@ -1,17 +1,76 @@
-# React + Vite
+# Portfolio & CV Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional web application designed to showcase your bio, skills, and experience. Built as an interactive digital resume that helps recruiters and professionals learn about your qualifications and background.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Professional Bio** - Introduce yourself to potential employers and recruiters
+- **Skills Showcase** - Highlight your technical expertise and professional competencies
+- **Experience Timeline** - Present your work history and career progression
+- **Responsive Design** - Optimized for viewing on desktop, tablet, and mobile devices
+- **Interactive UI** - Engaging user experience to make a strong first impression
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **JavaScript** (56%) - Interactive functionality and dynamic content
+- **CSS** (43.6%) - Styling and responsive layout
+- **HTML** (0.4%) - Document structure and semantics
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# web-app-cv
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/gunaindia1983-bit/web-app-cv.git
+   cd web-app-cv
+   ```
+
+2. **Open the application**
+   - Simply open `index.html` in your web browser to view the portfolio
+
+3. **Customize your content**
+   - Update your bio, skills, and experience sections in the HTML files
+   - Modify colors and styles in the CSS files as needed
+   - Customize interactions and animations with JavaScript
+
+## Project Structure
+
+```
+web-app-cv/
+├── index.html          # Main application file
+├── styles.css          # Styling and layout
+├── script.js           # Interactive functionality
+└── README.md           # This file
+```
+
+## Usage
+
+Navigate through your portfolio to view different sections of your professional profile. Each section is designed to effectively communicate your qualifications to potential employers.
+
+## Deployment
+
+You can deploy this web application to various platforms:
+- **GitHub Pages** - Free hosting directly from your repository
+- **Netlify** - Simple drag-and-drop deployment
+- **Vercel** - Fast deployment with automatic builds
+- **Any static hosting service** - Since this is a static site
+
+## Customization
+
+Feel free to customize the following:
+- Personal information and bio
+- Skills and technical expertise
+- Work experience and projects
+- Color scheme and design
+- Any additional sections relevant to your profile
+
+## License
+
+This project is open source and available under the MIT License.
+
+## Contact
+
+For inquiries about this portfolio or professional opportunities, feel free to reach out through your preferred contact method.
+
+---
+
+**Note:** This is your personal portfolio application. Keep your information up-to-date to ensure recruiters see your latest qualifications and achievements.
