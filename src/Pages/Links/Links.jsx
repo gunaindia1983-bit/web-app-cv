@@ -4,14 +4,14 @@ import "./Links.css"
 const websiteLinks = [
     {
         name: "LinkedIn ",
-        url: "https://linkedin.com"
+        url: "https://www.linkedin.com/in/gunasekaran-saravanan/"
     }, {
         name: "Github",
         url: "https://github.com/gunaindia1983-bit"
 
     }, {
         name: "Google Meet",
-        url: "https://meet.google.com"
+        url: "https://meet.google.com/nvs-qrpc-vgd"
     }]
 
 
